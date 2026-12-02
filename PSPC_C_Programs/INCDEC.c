@@ -1,3 +1,10 @@
 #include <stdio.h>
-int main(){int n;scanf("%d",&n);printf("n=%d\n",n++);printf("++n=%d\n",++n);printf("n=%d\n",n--);printf("--n=%d\n",--n);return 0;}
-
+int main() {
+    int n;
+    scanf("%d", &n);
+    printf("n=%d\n", n++);
+    printf("++n=%d\n", ++n);
+    printf("n=%d\n", n--);
+    printf("--n=%d\n", --n);
+    return 0;
+}
